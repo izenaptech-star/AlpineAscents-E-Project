@@ -1,0 +1,271 @@
+/* =====================================================
+   CONVERTED THEME - SAME AS FINAL THEME
+   Theme: Dark #17252a + Gold #e5b95c / #c99b43
+   ===================================================== */
+
+/* ================= GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark: #17252a;
+    --dark-2: #1f333a;
+    --gold: #e5b95c;
+    --gold-dark: #c99b43;
+    --gold-hover: #b8862b;
+    --white: #ffffff;
+    --text-light: #e1e5e6;
+    --text-muted: #b8c2c5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--dark);
+    color: #f5f5f5;
+    overflow-x: hidden;
+    line-height: 1.7;
+}
+
+body h1 {
+    color: var(--gold);
+}
+
+a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ================= HEADINGS - SAB JAGAH SAME ================= */
+h1 {
+    color: var(--gold);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+    line-height: 1.25;
+}
+
+h2 {
+    color: var(--gold);
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+    text-align: center;
+    font-size: clamp(24px, 3vw, 34px);
+    margin-bottom: 20px;
+}
+
+p {
+    color: var(--text-light);
+    font-size: 17px;
+}
+
+/* ================= NAVBAR - SAB PAGES SAME ================= */
+nav {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--white) !important;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+    padding: 8px 4% !important;
+}
+
+nav img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+nav ul li a {
+    color: var(--dark) !important;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.collapse ul li a:hover {
+    color: var(--gold-hover) !important;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* ================= COLUMNS IMAGES - VIDEO / GALLERY PAGE ================= */
+.col-md-6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.col-md-6 img {
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.col-md-6 img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 30px rgba(229, 185, 92, 0.3);
+}
+
+.col-md-4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.col-md-4 img {
+    width: 100%;
+    max-width: 350px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.col-md-4 img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 30px rgba(229, 185, 92, 0.3);
+}
+
+/* ================= FORM - FINAL THEME ME ================= */
+.form {
+    width: 90%;
+    max-width: 600px;
+    min-height: 350px;
+    height: auto;
+    background-color: var(--dark-2);
+    color: var(--white);
+    border: 1px solid rgba(229,185,92,0.15);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px auto;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.form:hover {
+    box-shadow: 0 12px 30px rgba(229, 185, 92, 0.2);
+}
+
+.form form {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 10px;
+}
+
+.form h1,
+.form h2 {
+    color: var(--gold);
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.form input,
+.form textarea,
+.form select {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    background: var(--dark);
+    color: var(--white);
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+}
+
+.form input:focus,
+.form textarea:focus,
+.form select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(229,185,92,0.2);
+}
+
+.form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form button {
+    width: 100%;
+    padding: 13px 28px;
+    border: 2px solid var(--gold-dark);
+    border-radius: 30px;
+    background-color: var(--gold-dark);
+    color: var(--dark);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.form button:hover {
+    background-color: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(229, 185, 92, 0.25);
+}
+
+/* ================= MOBILE - 768px ================= */
+@media screen and (max-width: 768px) {
+    footer {
+        text-align: center;
+    }
+    footer h2 {
+        text-align: center;
+    }
+    footer .footer-img {
+        margin: 10px auto;
+    }
+    footer .row {
+        text-align: center;
+    }
+
+    .col-md-4 img,
+    .col-md-6 img {
+        max-width: 100%;
+        height: 260px;
+    }
+
+    .form {
+        padding: 22px 18px;
+    }
+}
+
+/* ================= SMALL MOBILE - 576px ================= */
+@media screen and (max-width: 576px) {
+    .col-md-4 img,
+    .col-md-6 img {
+        height: 220px;
+        border-radius: 12px;
+    }
+    .col-md-3 img {
+        margin: 0 auto;
+    }
+}
